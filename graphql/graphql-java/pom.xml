@@ -151,7 +151,7 @@
         <graphql.java.generator.version>1.18</graphql.java.generator.version>
         <ratpack-core.version>1.9.0</ratpack-core.version>
         <nodes.version>0.5.0</nodes.version>
-        <httpclient.version>4.5.13</httpclient.version>
+        <httpclient.version>4.5.14</httpclient.version>
         <mockserver-netty.version>5.13.2</mockserver-netty.version>
         <mockserver-client-java.version>5.13.2</mockserver-client-java.version>
         <jetty-maven-plugin.version>10.0.7</jetty-maven-plugin.version>
